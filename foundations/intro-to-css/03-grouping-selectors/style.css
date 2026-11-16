@@ -1,1 +1,13 @@
 /* Add CSS Styling */
+.font{
+    font-size: 28px;
+    font-family: Helvetica, 'Times New Roman', sans-serif;
+    border-style:none;
+}
+#btn1{
+    background-color:black;
+    color:white;
+}
+#btn2{
+    background-color: yellow;
+}

@@ -1,1 +1,16 @@
 /* Add CSS Styling */
+.odd{
+    background-color:lightcoral;
+    font-family:Verdana,DejaVu Sans,sans-serif;
+}
+#no_2{
+    color:blue;
+    font-size:36px;
+}
+#no_4{
+    background-color:lightgreen;
+    font-weight: bold;
+}
+.adjust-font-size{
+    font-size:24px;
+}
